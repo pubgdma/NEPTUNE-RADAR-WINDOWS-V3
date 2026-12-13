@@ -254,6 +254,14 @@
                 <span data-i18n="player_names_compact">Player Names</span>
               </label>
               <label class="check-field">
+                <input id="show-clan-name" type="checkbox"/>
+                <span data-i18n="show_clan_name">Show Clan Name</span>
+              </label>
+              <label class="check-field">
+                <input id="show-clan-name-above" type="checkbox"/>
+                <span data-i18n="show_clan_name_above">Show Clan Name Above Name</span>
+              </label>
+              <label class="check-field">
                 <input id="show-fog-label" type="checkbox" checked/>
                 <span data-i18n="fog_label">FOG</span>
               </label>
@@ -304,7 +312,14 @@
                 <input id="player-icon-size" type="range" min="8" max="26" step="1" value="10"/>
               </label>
               <label class="field">
-                <span data-i18n="kill_highlight_threshold">Kill highlight threshold</span>
+                <span data-i18n="player_highlight_mode">Danger Mode</span>
+                <select id="player-highlight-mode">
+                  <option value="kills" data-i18n="highlight_kills">Radar Threshold</option>
+                  <option value="danger" data-i18n="highlight_danger">Neptune Danger KDA Damage</option>
+                </select>
+              </label>
+              <label class="field">
+                <span data-i18n="kill_highlight_threshold">Danger Kill Threshold</span>
                 <input id="kill-highlight-threshold" type="number" min="0" max="99" step="1" value="3"/>
               </label>
               <div class="field">
